@@ -14,3 +14,4 @@ These ideas are to build on this awesomeness and some of the ideas will sound cr
 5. Email or txt message when criteria is met, movement for more than 3 times in 5 minutes(I am seeing this in a home security door open situation).
 6.  Real world trigger (Ex. door bell ringer takes picture)
 7.  Motion on a portion of image only.(zoned motion)
+8. Linked Camera, motion on one triggers others to take pictures or videos, one does heavy Motion lifting other does heavy recording.
