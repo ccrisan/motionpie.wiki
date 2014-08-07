@@ -1,7 +1,7 @@
 Ideas Page
 Started by Rich Shumaker - Delete this line as we add to it.
 I put my name on this so you know it was started by a user and not the core programmer.
-Oh and this is brainstorming, we need to determine what possible, what is not, and itemize base on importance and reality based on time.
+Oh and this is brainstorming, we need to determine what possible, what is not, and itemize based on importance and reality based on time.
 
 This is brainstorming please understand it is easy to think up crazy ideas.
 This software is well made and works great right now.
