@@ -13,7 +13,8 @@ FTP User - Root
 FTP Pass. - Pi Serial(Can be found on web page after title motionPie-YourSerial#
 
 [[Ideas|Ideas for future versions]]
-Pleas use the new page for ideas of how to expand this awesome software.
+
+Please use the new page for ideas of how to expand this awesome software.
 
 
 
