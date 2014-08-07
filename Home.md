@@ -11,3 +11,7 @@ SSH - Can be set up from Web Browser
 FTP - Built in is an FTP no need to add it.
 FTP User - Root
 FTP Pass. - Pi Serial(Can be found on web page after title motionPie-YourSerial#
+
+Ideas - To expand this system
+I am new to GitHub and I wanted to create an Ideas Page and link it.
+I can create the page not sure of the linking.
