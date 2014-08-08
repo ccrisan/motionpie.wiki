@@ -16,3 +16,12 @@ These ideas are to build on this awesomeness and some of the ideas will sound cr
 7.  Motion on a portion of image only.(zoned motion)
 8. Linked Camera, motion on one triggers others to take pictures or videos, one does heavy Motion lifting other does heavy recording.
 9. USB microphone.
+
+From Larry104@ RasPi forum
+Here are some suggestions after playing with it for a while:
+Automatic Brightness: It behaves strange in low light situations (flickers between dark and bright) - if you turn it off it keeps staying in some random state (too dark or too bright). Some more control like the RPi Cam Web Interface has would be great.
+Streaming: I have problems getting streaming to work with IP Cam Viewer (iphone) - Anyone tried that?
+Capturing video during the night: It would be nice to have a lower framerate/longer exposure stream
+A reboot option would be nice to have
+Motion Detection: An easy way of defining keepout/include areas would be great
+A way to turn off the Cam LED
