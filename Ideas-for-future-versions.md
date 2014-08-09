@@ -16,6 +16,7 @@ These ideas are to build on this awesomeness and some of the ideas will sound cr
 7.  Motion on a portion of image only.(zoned motion)
 8. Linked Camera, motion on one triggers others to take pictures or videos, one does heavy Motion lifting other does heavy recording.
 9. USB microphone.
+10. Shutdown Button to shutdown Pi before you pull power to avoid data corruption.
 
 From Larry104@ RasPi forum
 Here are some suggestions after playing with it for a while:
