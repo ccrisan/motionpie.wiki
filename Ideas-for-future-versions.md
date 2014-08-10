@@ -30,3 +30,16 @@ A reboot option would be nice to have
 Motion Detection: An easy way of defining keepout/include areas would be great
 
 A way to turn off the Cam LED
+
+From Bob - Retired Bob at Pi forum
+For myself and only as suggestions. 
+
+I would like to see messaging/notification facilities added, as per the guide posted by Kean Walmsley at the following link.
+
+"http://through-the-interface.typepad.com/through_the_interface/2012/09/creating-a-motion-detecting-security-cam-with-a-raspberry-pi-part-2.html".
+
+I think that I have got this working in Wheezy! He used Python to achieve this. So if Python were to be accessible too then "The world would be my oyster.". As they say. Exposing the full potential of the Pi. 
+
+A shut down button would be nice too, just turning it off will surely create some corruption eventually?
+
+Bob.
