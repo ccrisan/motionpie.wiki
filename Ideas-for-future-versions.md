@@ -43,3 +43,24 @@ I think that I have got this working in Wheezy! He used Python to achieve this. 
 A shut down button would be nice too, just turning it off will surely create some corruption eventually?
 
 Bob.
+
+---New Post from RasPi Forum---
+
+by Gavinmc42 » Thu Aug 21, 2014 3:32 am
+Great OS.
+Works fine on my old 256MB model B's with PS3 webcams.
+Works with new B+ and Picamera as well.
+New version just released too.
+
+The PS3 Eye cams have 4 microphones.
+It would be nice to have them trigger pics/video from our dogs barking.
+Sound triggered instead of motion triggered.
+GPIO -PIR or RF wireless trigger inputs would be nice too.
+
+Looking in latest release .../programs/motioneye, code looks to be python, so GPIO trigger inputs should not be too hard?
+Not sure about audio, have not done much audio on RPi.
+
+Date and time would be nice to be editable, my standalone system has no internet connection.
+Might have to also add hardware battery backed RTC.
+GPS based NTP server?
+---End of New Post Ideas---
