@@ -1,8 +1,1 @@
-Hello,
-
-First off, great software and very nice interface.
-
-Whilst the install steps are pretty simple, we have created a guide which anyone should be able to follow at: 
-https://www.squirrelhosting.co.uk/hosting-blog/hosting-blog-info.php?id=94
-
-Keep up the good work :)
+An easier install guide can be found at [https://www.squirrelhosting.co.uk/hosting-blog/hosting-blog-info.php?id=94](https://www.squirrelhosting.co.uk/hosting-blog/hosting-blog-info.php?id=94).
