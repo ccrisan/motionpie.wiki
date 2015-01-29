@@ -5,3 +5,4 @@
 * [Installaton](https://github.com/ccrisan/motionPie/wiki/Installation)
 * [Configuration](https://github.com/ccrisan/motionPie/wiki/Configuration)
 * [Troubleshooting] (https://github.com/ccrisan/motionPie/wiki/Troubleshooting)
+* [Tweaks] (https://github.com/ccrisan/motionPie/wiki/Tweaks)
