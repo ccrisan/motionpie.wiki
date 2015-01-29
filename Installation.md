@@ -71,3 +71,16 @@ Although not recommended, you may want to compile the latest GIT version. You ne
 6. write the image file to your SD card using your preferred method (e.g. with `dd`, replacing `/dev/mmcblk0` with your SD card reader device):
 
         sudo dd if=output/[sbc]/images/motionPie.img of=/dev/mmcblk0 bs=4M
+
+### First Boot ###
+
+When booting a fresh image installation, a few initialization steps will take place and therefore the system won't be ready for about 1-2 minutes. These steps are:
+
+* preparing the data partition on the SD card
+* configuring SSH remote access
+* setting the default root password for remote login (to the PI's serial number)
+* auto-configuring any installed video devices
+
+As soon as your motionPie is ready it will listen on port 80 and present you with a web user interface. Click on the key icon on the upper left side of the page to *switch user* to admin. Use `admin` with no password when asked for credentials.
+
+Of course your motionPie needs an IP address before you can communicate with it so you'll have to use the ethernet connection with DHCP enabled, at least for the first configuration.
