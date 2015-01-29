@@ -1,1 +1,4 @@
-![motioneye1](https://bitbucket.org/ccrisan/motioneye/wiki/Screenshots)
+[[motioneye1.png]]
+[[motioneye1.png]]
+[[motioneye1.png]]
+[[motioneye1.png]]
