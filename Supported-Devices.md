@@ -1,1 +1,1 @@
-Currently only [Raspberry PI](www.raspberrypi.org) is supported.
+Currently only [Raspberry PI](http://www.raspberrypi.org) is supported.
