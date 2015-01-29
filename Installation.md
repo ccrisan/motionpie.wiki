@@ -79,7 +79,7 @@ When booting a fresh image installation, a few initialization steps will take pl
 * preparing the data partition on the SD card
 * configuring SSH remote access
 * setting the default root password for remote login (to the PI's serial number)
-* auto-configuring any installed video devices
+* auto-configuring any installed camera devices
 
 As soon as your motionPie is ready it will listen on port 80 and present you with a web user interface. Click on the key icon on the upper left side of the page to *switch user* to admin. Use `admin` with no password when asked for credentials.
 
