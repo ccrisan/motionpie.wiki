@@ -1,0 +1,1 @@
+[supported devices](https://github.com/ccrisan/motionPie/wiki/Supported-Devices) | [installation] (https://github.com/ccrisan/motionPie/wiki/Installation)
