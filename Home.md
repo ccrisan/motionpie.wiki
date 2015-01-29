@@ -2,4 +2,4 @@
 
 [Here](https://bitbucket.org/ccrisan/motioneye/wiki/Screenshots) are some screenshots.
 
-Check out the [supported devices](https://github.com/ccrisan/motionPie/wiki/Supported-Devices).
+Check out the [supported devices](https://github.com/ccrisan/motionPie/wiki/Supported-Devices) and the [install guide](https://github.com/ccrisan/motionPie/wiki/Installation)
