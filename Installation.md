@@ -81,6 +81,7 @@ When booting a fresh image installation, a few initialization steps will take pl
 * setting the default root password for remote login (to the PI's serial number)
 * auto-configuring any installed camera devices
 
-As soon as your motionPie is ready it will listen on port 80 and present you with a web user interface. Click on the key icon on the upper left side of the page to *switch user* to admin. Use `admin` with no password when asked for credentials.
+Of course your motionPie needs an IP address before you can communicate with it so you'll have to use the ethernet connection with DHCP enabled, at least for the first configuration. This will set the IP address of the Raspberry Pi.
 
-Of course your motionPie needs an IP address before you can communicate with it so you'll have to use the ethernet connection with DHCP enabled, at least for the first configuration.
+As soon as your motionPie is ready it will listen on port 80 and present you with a web user interface. To access this, enter the IP address of the Raspberry Pi in the address bar of your browser.  To find the address, connect to your router (most routers can display the addresses of all connected devices) and look for a device name beginning with "mp-".  Alternatively, use a network scanner such as the free phone app `fing`. Click on the key icon on the upper left side of the page to *switch user* to admin. Use `admin` with no password when asked for credentials.
+
