@@ -7,7 +7,7 @@
 * [Screenshots](https://github.com/ccrisan/motionPie/wiki/Screenshots)
 * [Supported Devices](https://github.com/ccrisan/motionPie/wiki/Supported-Devices)
 * [Hardware Requirements](https://github.com/ccrisan/motionPie/wiki/Hardware-Requirements)
-* [Installaton](https://github.com/ccrisan/motionPie/wiki/Installation)
+* [Installation](https://github.com/ccrisan/motionPie/wiki/Installation)
 * [Configuration](https://github.com/ccrisan/motionPie/wiki/Configuration)
 * [Troubleshooting] (https://github.com/ccrisan/motionPie/wiki/Troubleshooting)
 * [Tweaks] (https://github.com/ccrisan/motionPie/wiki/Tweaks)
