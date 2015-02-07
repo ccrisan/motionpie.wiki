@@ -1,3 +1,7 @@
+#### I am only getting white-on-black text on my monitor. Where is my UI?
+
+motionPie will never display anything beautiful on your monitor - it is meant to only be used from a web browser. The ugly text that appears on the monitor is actually useful when debugging. Most users should ignore it.
+
 #### Why do I get *permission denied* when trying to log in with SSH?
 
 Make sure you use `root` or `admin` as username. Use the password you set for the administrator in the UI. By default (or when the administrator's password is empty), you need to enter the board's serial number as password.
