@@ -4,7 +4,7 @@ motionPie uses three partitions:
 
 	1. a boot partition, FAT32, about 16M, mounted read-only at /boot
 	2. a root partition, EXT4, about 120M, mounted read-only at /
-	3. a data partition, EXT4, fills up the entire remaining card space, mounted read-wrtie at /data
+	3. a data partition, EXT4, fills up the entire remaining card space, mounted read-write at /data
 	
 The *boot* and *root* partitions are both overwritten when performing an update (except for the `/boot/config.txt` file which is preserved). Whenever you need to change something on either *root* or *boot* partitions, run the following command to make them writable:
 
