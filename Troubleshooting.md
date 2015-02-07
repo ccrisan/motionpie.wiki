@@ -8,7 +8,7 @@ NTP is used to synchronize the system time, so an Internet connection is require
 
 ### Shell Access ###
 
-If you connect a monitor and a keyboard to your board, you'll be prompted to login in the text console. `root` is the username and the password is your administrator's password that you had configured in the UI. If you haven't configured it (i.e. you left it empty), the password is the serial number of your unit. Don't worry, the serial number is part of motionPie's hostname and will appear as part of the welcome banner when you're prompted for a password.
+If you connect a monitor and a keyboard to your board, you'll be prompted to login in the text console. `root` is the username and the password is your administrator's password that you had configured in the UI. If you haven't configured it (i.e. you left it empty), the password is the serial number of your unit. Don't worry, the serial number is part of motionPie's hostname and will appear as part of the welcome banner when you're prompted for a password. For your convenience, you can use `admin` as an alias for the `root` user.
 
 You can also log into your motionPie using ssh or putty. It listens on the standard 22 port, unless you tweaked the system otherwise.
 
