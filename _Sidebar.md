@@ -7,4 +7,5 @@
 * [Configuration](https://github.com/ccrisan/motionPie/wiki/Configuration)
 * [FAQ] (https://github.com/ccrisan/motionPie/wiki/FAQ)
 * [Troubleshooting] (https://github.com/ccrisan/motionPie/wiki/Troubleshooting)
+    * [Raspberry PI] (https://github.com/ccrisan/motionPie/wiki/Troubleshooting-Raspberry-PI)
 * [Tweaks] (https://github.com/ccrisan/motionPie/wiki/Tweaks)
