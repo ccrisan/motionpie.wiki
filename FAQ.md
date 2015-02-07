@@ -8,10 +8,17 @@ Make sure you use `root` or `admin` as username. `admin` is just an alias for `r
 
 Also keep in mind that passwords are applied at boot so your new password will be fully effective only after a reboot.
 
-#### I can't seem to find `apt-get` or any other package manager. What gives?
-
-motionPie is not a general-purpose Linux distribution. You *can't* install packages like you do with a normal distro. If you need to further customize your setup, installing [motionEye](https://bitbucket.org/ccrisan/motioneye/) on a common distro is recommended. 
-
 #### What's my board's serial number?
 
 Your motionPie's hostname is displayed in the UI in the top bar, when logged in as administrator. It has the form `mp-xxxxxxxx`, where `xxxxxxxx` is the serial number.
+
+#### I can't seem to find `apt-get` or any other package manager. What gives?
+
+motionPie is not a general-purpose Linux distribution. You *can't* install packages like you do with a normal distro. If you need to further customize your setup, installing [motionEye](https://bitbucket.org/ccrisan/motioneye/) on a common distro is recommended.
+
+#### Why do I get *Read-only file system* when trying to edit a file?
+
+Both the *boot* and the *root* partitions are mounted read-only to prevent filesystem corruption. If you want to make changes to a file on any of these two partitions, re-mount them as writable:
+
+    mount -o remount,rw /
+    mount -o remount,rw /boot
