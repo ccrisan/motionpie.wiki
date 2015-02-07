@@ -19,7 +19,7 @@ There's no `/etc/network/interfaces` file. Networking is configured by `/etc/ini
 
 The wifi script looks for `/data/etc/wpa_supplicant.conf`; if found, it's used to establish the wifi connection. If this file is absent, it looks for `/etc/wpa_supplicant.conf` (normally created by `writeimage.sh`) and it copies it over to `/data/etc/`, using it thereafter. If none of the files are present, wifi connection is skipped.
 
-The network script looks for `/data/etc/static_ip.conf`; if found, it's used for configuring the IP of the *first* connected interface (`wlan0`, `eth0` in this order). If this file is absent, it looks for `/etc/static_ip.conf` (normally created by `writeimage.sh`) and it copies it over to `/data/etc`, using it thereafter.. If none of the files are present, all the connected interfaces are configured using *DHCP*.
+The network script looks for `/data/etc/static_ip.conf`; if found, it's used for configuring the IP of the *first* connected interface (`wlan0`, `eth0` in this order). If this file is absent, it looks for `/etc/static_ip.conf` (normally created by `writeimage.sh`) and it copies it over to `/data/etc`, using it thereafter. If none of the files are present, all the connected interfaces are configured using *DHCP*.
 
 Here's an example of a `static_ip.conf` file:
 
