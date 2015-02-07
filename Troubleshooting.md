@@ -1,7 +1,3 @@
-### No User Interface On Monitor ###
-
-motionPie will never display anything useful on your monitor. It is meant to only be used from a web browser. The ugly text that appears on the monitor is actually useful when debugging motionPie. Most users should ignore it.
-
 ### Raspberry PI Model A ###
 
 *Model A* has no wired ethernet connector and thus it's impossible to access it unless it is connected to a wireless network. To preconfigure the wireless network for a Model A you must use `writeimage.sh` with the `-n ssid:psk` argument.
