@@ -4,7 +4,7 @@ motionPie will never display anything beautiful on your monitor - it is meant to
 
 #### Why do I get *permission denied* when trying to log in with SSH?
 
-Make sure you use `root` or `admin` as username. Use the password you set for the administrator in the UI. By default (or when the administrator's password is empty), you need to enter the board's serial number as password.
+Make sure you use `root` or `admin` as username. `admin` is just an alias for `root`. Use the password you set for the administrator in the UI. By default (or when the administrator's password is empty), you need to enter the board's serial number as password.
 
 Also keep in mind that passwords are applied at boot so your new password will be fully effective only after a reboot.
 
