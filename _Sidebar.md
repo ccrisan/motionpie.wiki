@@ -5,5 +5,6 @@
 * [Hardware Requirements](https://github.com/ccrisan/motionPie/wiki/Hardware-Requirements)
 * [Installation](https://github.com/ccrisan/motionPie/wiki/Installation)
 * [Configuration](https://github.com/ccrisan/motionPie/wiki/Configuration)
+* [FAQ] (https://github.com/ccrisan/motionPie/wiki/FAQ)
 * [Troubleshooting] (https://github.com/ccrisan/motionPie/wiki/Troubleshooting)
 * [Tweaks] (https://github.com/ccrisan/motionPie/wiki/Tweaks)
