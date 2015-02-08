@@ -1,4 +1,4 @@
-### Stable Version ###
+### Write The OS Image ###
 
 All releases are available from [here](https://github.com/ccrisan/motionPie/releases) and are marked by date.
 
@@ -44,25 +44,6 @@ All releases are available from [here](https://github.com/ccrisan/motionPie/rele
 * `[-w]` - disables rebooting when the network connection is lost
 
     **If you don't know how to write an OS image to an SD card**, just follow [these instructions](http://www.raspberrypi.org/documentation/installation/installing-images/README.md). System customizations are not available when using these methods.
-
-### Latest GIT Version ###
-
-Although not recommended, you may want to compile the latest GIT version. You need a computer running Linux to do this. Follow the steps below to download, compile and prepare the image from the GIT repo. Replace [sbc] with your actual SBC (e.g. `raspberrypi`).
-
-1. make sure your system meets the [BuildRoot requirements](http://buildroot.uclibc.org/downloads/manual/manual.html#requirement)
-2. clone the repository:
-    
-        git clone --depth 1 https://github.com/ccrisan/motionPie.git
-
-3. build the image for your SBC (you'll be prompted for your password to be come root at some point):
-
-        cd motionPie && ./build.sh [sbc]
-
-    If everything went well, you will find your freshly built image at `output/[sbc]/images/motionPie.img`.
-
-6. write the image file to your SD card using your preferred method (e.g. with `dd`, replacing `/dev/mmcblk0` with your SD card reader device):
-
-        sudo dd if=output/[sbc]/images/motionPie.img of=/dev/mmcblk0 bs=4M
 
 ### First Boot ###
 
