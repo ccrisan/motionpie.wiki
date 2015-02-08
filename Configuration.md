@@ -11,8 +11,6 @@ The web user interface allows you to configure pretty much everything. You'll pr
 
 The installed camera devices are normally automatically detected and configured for you, but you can however add more devices (including remote devices) from the settings panel.
 
-If you know your way around Linux and you wish to tweak advanced settings you'll find a few configuration files on the third partition of the SD card, in the folder `etc`. You'll probably find `motion.conf`, `thread-x.conf` and `wpa_supplicant.conf` of particular interest.
-
 ### Normal Use ###
 
 There are two users that can be used to access the web interface: `admin` and `user`. The former is meant for administrative purposes while the later should be used for surveillance.
