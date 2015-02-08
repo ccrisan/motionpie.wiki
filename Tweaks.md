@@ -1,4 +1,4 @@
-### Partition Layout ###
+### Partition Layout
 
 motionPie uses three partitions:
 
@@ -13,7 +13,7 @@ The *boot* and *root* partitions are both overwritten when performing an update 
 
 The *data* partition contains all the configuration files as well as media files (recorded movies and pictures taken). It is created and formatted at first boot. Wiping out the *data* partition is equivalent to a *factory reset*.
 
-### Manually Editing Network Configuration ###
+### Manually Editing Network Configuration
 
 There's no `/etc/network/interfaces` file. Networking is configured by `/etc/init.d/S35wifi` and `/etc/init.d/S40network`.
 
@@ -27,6 +27,12 @@ Here's an example of a `static_ip.conf` file:
 	static_gw="192.168.0.1"
 	static_dns="8.8.8.8"
 
-### Tweaking motionEye ###
+### Tweaking motionEye
 
 motionEye is installed at `/programs/motioneye`, on the *root* partition. After remounting the root partition read-write, you can edit `/programs/motioneye/settings.py` and its startup script, `/etc/init.d/S95motioneye`.
+
+### Tweaking motion
+
+The main motion daemon is (re)started automatically by motionEye when required; it is not started at boot by any init script. The configuration files used by motions can be found at `/data/etc/motion.conf` and `/data/etc/thread-x.conf`, where `x` is the camera number (starting at 1).
+
+You can make changes to these files as you please, but keep in mind that various options corresponding to the settings found in the UI settings panel will be overwritten when applying settings in the UI. However configuration variables that are not covered by the UI are left untouched when settings are applied.
