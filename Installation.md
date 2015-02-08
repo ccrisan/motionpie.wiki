@@ -2,8 +2,8 @@
 
 All releases are available from [here](https://github.com/ccrisan/motionPie/releases) and are marked by date.
 
-1. download the latest stable release (called `motionPie-YYYYmmdd.img.gz`)
-2. extract the image file called `motionPie.img` from the archive
+1. download the latest stable release called `motionpie-[sbc]-yyymmdd.img.gz`, where *[sbc]* is the name of your board
+2. extract the image file from the archive
 3. write the image file to your SD card:
 
     **If you run Linux or OSX**, there's a [writeimage.sh](https://raw.githubusercontent.com/ccrisan/motionPie/master/board/raspberrypi/writeimage.sh) script that will do everything for you, including the setup of a wireless network connection. Just run the script as follows (replacing the arguments with appropriate values):
