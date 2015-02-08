@@ -9,4 +9,4 @@
 * [Troubleshooting] (https://github.com/ccrisan/motionPie/wiki/Troubleshooting)
     * [Raspberry PI] (https://github.com/ccrisan/motionPie/wiki/Troubleshooting-Raspberry-PI)
 * [Tweaks] (https://github.com/ccrisan/motionPie/wiki/Tweaks)
-* [BuildingFromSource] (https://github.com/ccrisan/motionPie/wiki/Building-From-Source)
+* [Building From Source] (https://github.com/ccrisan/motionPie/wiki/Building-From-Source)
