@@ -2,7 +2,7 @@
 
 All releases are available from [here](https://github.com/ccrisan/motionPie/releases) and are marked by date.
 
-1. download the latest stable release called `motionpie-[sbc]-yyymmdd.img.gz`, where *[sbc]* is the name of your board
+1. download the latest stable release called `motionpie-[sbc]-yyyymmdd.img.gz`, where *[sbc]* is the name of your board
 2. extract the image file from the archive
 3. write the image file to your SD card:
 
