@@ -54,18 +54,10 @@ Although not recommended, you may want to compile the latest GIT version. You ne
     
         git clone --depth 1 https://github.com/ccrisan/motionPie.git
 
-3. choose the configuration for your SBC:
+3. build the image for your SBC (you'll be prompted for your password to be come root at some point):
 
-        make [sbc]_defconfig
+        cd motionPie && ./build.sh [sbc]
 
-4. compile everything (don't use `-j`):
-
-        make
-
-5. prepare your image file (will invoke sudo):
-
-        board/[sbc]/mkimage.sh
-        
     If everything went well, you will find your freshly built image at `output/[sbc]/images/motionPie.img`.
 
 6. write the image file to your SD card using your preferred method (e.g. with `dd`, replacing `/dev/mmcblk0` with your SD card reader device):
@@ -78,12 +70,11 @@ When booting a fresh image installation, a few initialization steps will take pl
 
 * preparing the data partition on the SD card
 * configuring SSH remote access
-* setting the default root password for remote login (to the PI's serial number)
+* setting the default root password for remote login (to the board's serial number)
 * auto-configuring any installed camera devices
 
-Of course your motionPie needs an IP address before you can communicate with it so you'll have to use the ethernet connection with DHCP enabled, at least for the first configuration. This will set the IP address of the Raspberry Pi.
+Of course your motionPie needs an IP address before you can communicate with it so you'll have to use the ethernet connection with DHCP enabled, at least for the first configuration.
 
-As soon as your motionPie is ready it will listen on port 80 and present you with a web user interface. To access this, enter the IP address of the Raspberry Pi in the address bar of your browser.  To find the address, connect to your router (most routers can display the addresses of all connected devices) and look for a device name beginning with "mp-".  Alternatively, use a network scanner such as the free phone app `fing`. 
+As soon as your motionPie is ready it will listen on port 80 and present you with a web user interface. To access it, enter the IP address of your board in the address bar of your browser. To find the address, connect to your router (most routers can display the addresses of all connected devices) and look for a device name beginning with "mp-".  Alternatively, you can use a network scanner such as the free phone app `Fing`.
 
-Click on the key icon on the upper left side of the page to *switch user* to admin. Use `admin` with no password when asked for credentials.
-
+Click on the key icon on the upper left side of the page to *switch user* to administrator. Use `admin` with no password when asked for credentials.
