@@ -4,7 +4,7 @@ Please post your best Setting and screen shots. With us sharing settings we can 
 dkelley810:
 I am using a Raspberry Pi B with a NoIR Pi Cam attached.
 I have two sets of settings that I use. one for Day and one for Night.
-![My Day Settings](file:///home/dennis/Pictures/MotionPie%20Pictures/motionpie%20day.png)
+
 
 
 
