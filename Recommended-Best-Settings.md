@@ -1,0 +1,1 @@
+This where we can post our best settings. Please provide details so we can all learn what works and what does not work for our setup.
