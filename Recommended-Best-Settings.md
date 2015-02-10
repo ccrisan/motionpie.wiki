@@ -1,0 +1,1 @@
+Please post your best Setting and screen shots. With us sharing settings we can work together to adjust an awesome tool to work the best for our needs.
