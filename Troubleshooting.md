@@ -1,13 +1,19 @@
-### System Continuously Rebooting ###
+### System Continuously Rebooting
 
 The system will reboot whenever something goes wrong (i.e. disconnected from network, software hangs or kernel crashes). This is accomplished using the hardware watchdog as well as software watch scripts. It is therefore possible that the system enter an indefinite reboot loop if, for example, the network is misconfigured. Invoking `writeimage.sh` with `-w` when writing the image disables rebooting when wireless connection issues are encountered.
 
-### Date & Time ###
+### Date & Time
 
-NTP is used to synchronize the system time, so an Internet connection is required. Initial date is set upon each boot and uses HTTP instead of NTP for faster boot. The local time is established by the time zone setting in the web UI.
+A HTTP request is used to synchronize the system time, so make sure the Internet connection is working and allows direct connections on port 80. Initial date is set upon each boot and is updated every 15 minutes. The local time is established by the time zone setting in the web UI.
 
-### Shell Access ###
+### Shell Access
 
 If you connect a monitor and a keyboard to your board, you'll be prompted to login in the text console. `root` is the username and the password is your administrator's password that you had configured in the UI. If you haven't configured it (i.e. you left it empty), the password is the serial number of your unit. Don't worry, the serial number is part of motionPie's hostname and will appear as part of the welcome banner when you're prompted for a password. For your convenience, you can use `admin` as an alias for the `root` user.
 
 You can also log into your motionPie using ssh or putty. It listens on the standard 22 port, unless you tweaked the system otherwise.
+
+### Wireless Connection Problems
+
+Make sure you have a WPA/WPA2-enabled wireless network; other security/encryption methods won't work with motionPie.
+
+Check that you don't have extra spaces or tabs around the configured network name and key.
