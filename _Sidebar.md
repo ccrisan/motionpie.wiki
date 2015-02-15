@@ -10,4 +10,3 @@
     * [Raspberry PI] (https://github.com/ccrisan/motionPie/wiki/Troubleshooting-Raspberry-PI)
 * [Tweaks] (https://github.com/ccrisan/motionPie/wiki/Tweaks)
 * [Building From Source] (https://github.com/ccrisan/motionPie/wiki/Building-From-Source)
-* [Recommended Best Settings] (https://github.com/ccrisan/motionPie/wiki/Recommended-Best-Settings)
