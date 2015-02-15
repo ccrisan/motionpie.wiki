@@ -10,6 +10,10 @@ Note: Internet Explorer doesn't support MJPEG streams at all; Chrome plays them 
 
 **Embed URL** provides a complete standalone HTML document (i.e. web page) that can be opened in most modern browsers and that will refresh automatically. Think of it as the camera frame part of the UI without any surrounding elements. You can use this to embed the stream into another web page, using an `<iframe>` HTML tag.
 
+#### What should I do to have pictures attached to motion notification emails?
+
+Just enable still images and set *Capture Mode* to *Motion Triggered*.
+
 ## Software Updates
 
 #### How can I update my motionPie setup to the latest version?
