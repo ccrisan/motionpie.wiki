@@ -1,12 +1,12 @@
 * [Home](https://github.com/ccrisan/motionPie/wiki)
-* [Features](https://github.com/ccrisan/motionPie/wiki/Features)
-* [Screenshots](https://github.com/ccrisan/motionPie/wiki/Screenshots)
-* [Supported Devices](https://github.com/ccrisan/motionPie/wiki/Supported-Devices)
-* [Hardware Requirements](https://github.com/ccrisan/motionPie/wiki/Hardware-Requirements)
-* [Installation](https://github.com/ccrisan/motionPie/wiki/Installation)
-* [Configuration](https://github.com/ccrisan/motionPie/wiki/Configuration)
-* [FAQ] (https://github.com/ccrisan/motionPie/wiki/FAQ)
-* [Troubleshooting] (https://github.com/ccrisan/motionPie/wiki/Troubleshooting)
-    * [Raspberry PI] (https://github.com/ccrisan/motionPie/wiki/Troubleshooting-Raspberry-PI)
-* [Tweaks] (https://github.com/ccrisan/motionPie/wiki/Tweaks)
-* [Building From Source] (https://github.com/ccrisan/motionPie/wiki/Building-From-Source)
+* [[Features|Features]]
+* [[Screenshots|Screenshots]]
+* [[Supported Devices|Supported-Devices]]
+* [[Hardware Requirements|Hardware-Requirements]]
+* [[Installation|Installation]]
+* [[Configuration|Configuration]]
+* [[FAQ|FAQ]]
+* [[Troubleshooting|Troubleshooting]]
+    * [[Raspberry PI|Troubleshooting-Raspberry-PI]]
+* [[Tweaks|Tweaks]]
+* [[Building From Source|Building-From-Source]]
