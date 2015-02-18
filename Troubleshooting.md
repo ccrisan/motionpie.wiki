@@ -17,3 +17,16 @@ You can also log into your motionPie using ssh or putty. It listens on the stand
 Make sure you have a WPA/WPA2-enabled wireless network; other security/encryption methods won't work with motionPie.
 
 Check that you don't have extra spaces or tabs around the configured network name and key.
+
+### Network Shares
+
+Wrong values for the network share settings will stop the camera from working at all. You need to know exactly what your share parameters are and to carefully input them in the UI. The easiest way to tell the various parameters is by understanding an example. Consider the following share path (as it appears in Windows Explorer's location bar):
+
+    \\192.168.0.1\myshare1\some\path
+
+* `192.168.0.1` is obviously the IP address of the network server and goes in the field named `Network Server`
+* `myshare1` is the name of the share and goes in the field named `Share Name`
+* `\some\path` is the path relative to the share; it goes in the field named `Root Directory`, after changing backslashes to forward shashes (i.e. `/some/path`)
+* needless to say, your credentials (not visible in the example) go in the `Share Username` and `Share Password` fields
+
+Avoid using spaces or special characters in your share names, credentials and any directories that make up the relative path.
