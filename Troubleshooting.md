@@ -26,7 +26,7 @@ Wrong values for the network share settings will stop the camera from working at
 
 * `192.168.0.1` is obviously the IP address of the network server and goes in the field named `Network Server`; you may also use the server's NetBIOS name (usually the hostname) instead of the IP address;
 * `myshare1` is the name of the share and goes in the field named `Share Name`
-* `\some\path` is the path relative to the share; it goes in the field named `Root Directory`, after changing backslashes to forward shashes (i.e. `/some/path`)
+* `\some\path` is the path relative to the share; it goes in the field named `Root Directory`, after changing backslashes to forward slashes (i.e. `/some/path`)
 * needless to say, your credentials (not visible in the example) go in the `Share Username` and `Share Password` fields
 
 Avoid using spaces or special characters in your share names, credentials and any directories that make up the relative path.
