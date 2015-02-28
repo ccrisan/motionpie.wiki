@@ -6,44 +6,13 @@ All releases are available from [here](https://github.com/ccrisan/motionPie/rele
 2. extract the image file from the archive
 3. write the image file to your SD card:
 
-    **If you run Linux or OSX**, there's a [writeimage.sh](https://raw.githubusercontent.com/ccrisan/motionPie/master/board/raspberrypi/writeimage.sh) script that will do everything for you, including the setup of a wireless network connection. Just run the script as follows (replacing the arguments with appropriate values):
-    
+    **If you run Windows**, just follow [these instructions](http://www.raspberrypi.org/documentation/installation/installing-images/windows.md).
+
+    **If you run Linux or OSX**, there's a [writeimage.sh](https://raw.githubusercontent.com/ccrisan/motionPie/master/board/common/writeimage.sh) script that will do everything for you, including the setup of a wireless network connection. Just run the script as follows (replacing the arguments with appropriate values):
+
         ./writeimage.sh -d /dev/mmcblk0 -i /path/to/motionPie.img -n yournet:yourkey
-        
-   Optionally you can give other arguments to `writeimage.sh` to configure various features of your system. Here's a full list of available arguments:
 
-* `<-i image_file>` - indicates the path to the image file (e.g. `-i /home/user/Download/motionPie.img`)
-* `<-d sdcard_dev>` - indicates the path to the sdcard block device (e.g. `-d /dev/mmcblk0`)
-* `[-a off|public|auth|writable]` - configures the internal samba server (e.g. `-a auth`)
-    * default - shares are read-only, no authentication required
-    * `off` - samba server disabled
-    * `public` - shares are read-only, no authentication required
-    * `auth` - shares are read-only, authentication required
-    * `writable` - shares are writable, authentication required
-* `[-f off|public|auth|writable]` - configures the internal ftp server (e.g. `-f auth`)
-    * default - read-only mode, anonymous logins
-    * `off` - ftp server disabled
-    * `public` - read-only mode, anonymous logins
-    * `auth` - read-only mode, authentication required
-    * `writable` - writable mode, authentication required
-* `[-h off|on]` - configures the internal ssh server (e.g. `-h on`)
-    * default - ssh server enabled
-    * `off` - ssh server disabled
-    * `on` - ssh server enabled
-* `[-l]` - disables the LED on the CSI camera module
-* `[-n ssid:psk]` - sets the wireless network name and key (e.g. `-n mynet:mykey1234`)
-* `[-o none|modest|medium|high|turbo]` - overclocks the PI according to a preset (e.g. `-o high`)
-    * default - arm=900Mhz, core=500Mhz, sdram=500MHz, ov=6
-    * `none` - arm=700Mhz, core=250Mhz, sdram=400MHz, ov=0
-    * `modest` - arm=800Mhz, core=250Mhz, sdram=400MHz, ov=0
-    * `medium` - arm=900Mhz, core=250Mhz, sdram=450MHz, ov=2
-    * `high` - arm=950Mhz, core=250Mhz, sdram=450MHz, ov=6
-    * `turbo` - arm=1000Mhz, core=500Mhz, sdram=600MHz, ov=6
-* `[-p port]` - listen on the given port rather than on 80 (e.g. `-p 8080`)
-* `[-s ip/cidr:gw:dns]` - sets a static IP configuration instead of DHCP (e.g. `-s 192.168.3.107/24:192.168.3.1:8.8.8.8`)
-* `[-w]` - disables rebooting when the network connection is lost
-
-    **If you don't know how to write an OS image to an SD card**, just follow [these instructions](http://www.raspberrypi.org/documentation/installation/installing-images/README.md). System customizations are not available when using these methods.
+    Any other image writing method should work, including using the Unix `dd` command.
 
 ### First Boot ###
 
