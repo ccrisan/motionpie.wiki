@@ -4,11 +4,15 @@
 
 **Snapshot URL** serves *a single* JPEG file when requested. The served JPEG image is always the most recently captured frame. You can use this URL as the `src` attribute of an `<img>` HTML tag but keep in mind that *it won't update automatically*. You shouldn't use this unless you know what you are doing.
 
-**Streaming URL** provides MJPEG streaming. It can be used as a source for other applications that deal with video streams and know how to handle MJPEGs, or it can be used as the `src` attribute of an `<img>` HTML tag. 
+**Streaming URL** provides MJPEG streaming. It can be used as a source for other applications that deal with video streams and know how to handle MJPEGs, or it can be used as the `src` attribute of an `<img>` HTML tag.
 
 Note: Internet Explorer doesn't support MJPEG streams at all; Chrome plays them nicely if they are part of a web page but won't display anything if the streaming URL is entered directly in the address bar.
 
 **Embed URL** provides a complete standalone HTML document (i.e. web page) that can be opened in most modern browsers and that will refresh automatically. Think of it as the camera frame part of the UI without any surrounding elements. You can use this to embed the stream into another web page, using an `<iframe>` HTML tag.
+
+#### How can I enable authentication for the MJPEG stream?
+
+Simply setting a password for the surveillance user will determine the MJPEG stream to use the surveillance credentials.
 
 #### What should I do to have pictures attached to motion notification emails?
 
