@@ -29,7 +29,7 @@ Here's an example of a `static_ip.conf` file:
 
 ### Tweaking motionEye
 
-motionEye is installed at `/programs/motioneye`, on the *root* partition. After remounting the root partition read-write, you can edit `/programs/motioneye/settings.py` and its startup script, `/etc/init.d/S95motioneye`.
+motionEye is installed at `/programs/motioneye`, on the *root* partition. After remounting the root partition read-write, you can edit `/programs/motioneye/settings.py` and its startup script, `/etc/init.d/S95motioneye`. If you want to override a setting and make it persistent across updates, add it to `/data/etc/motioneye.conf` (following the file format and syntax).
 
 ### Tweaking motion
 
