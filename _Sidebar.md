@@ -7,6 +7,6 @@
 * [[Configuration|Configuration]]
 * [[FAQ|FAQ]]
 * [[Troubleshooting|Troubleshooting]]
-    * [[Raspberry PI|Troubleshooting-Raspberry-PI]]
+    * [[Raspberry PI Model A|Troubleshooting-Raspberry-PI-Model-A]]
 * [[Tweaks|Tweaks]]
 * [[Building From Source|Building-From-Source]]
