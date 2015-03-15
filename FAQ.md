@@ -44,6 +44,8 @@ If after 30 minutes it still hasn't finished, chances are that something went wr
 
 If you don't care about your previous settings and media files saved on the SD card, you can proceed with installing the new version from scratch. If you want to preserve your settings (and media files), you'll need to make a backup of your SD card's data partition (you'll probably need Linux for that), and restore it later, after you have manually installed the new version.
 
+Starting with [20150315](https://github.com/ccrisan/motionPie/releases/tag/20150315) you can create a backup of your settings, so that you can restore them later if you're forced to write the OS image from scratch.
+
 #### I noticed a new version has been released. Why does my motionPie say it's up-to-date?
 
 Either the new version is marked as *pre-release* (i.e. it still needs some testing before going stable) or the new version is simply not available for your board.
