@@ -18,7 +18,7 @@
 
 ### Odroid C1 *(coming soon)*
 
-* [board home page](http://www.raspberrypi.org)
+* [board home page](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G141578608433)
 
 ### Cubietruck *(coming soon)*
 
