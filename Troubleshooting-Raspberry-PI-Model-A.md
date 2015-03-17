@@ -1,4 +1,5 @@
 Model A(+) has no wired ethernet connector and thus it's impossible to access it unless it is connected to a wireless network. To preconfigure the wireless network for a Model A you have two options:
+
     * use [writeimage.sh](https://raw.githubusercontent.com/ccrisan/motionPie/master/writeimage.sh) with the `-n ssid:psk` argument (requires Linux or OSX)
     * use a model B to boot it, configure the wireless network in the settings panel and boot the SD card on your model A
 
