@@ -8,7 +8,7 @@ All releases are available from [here](https://github.com/ccrisan/motionPie/rele
 
     **If you run Windows**, just follow [these instructions](http://www.raspberrypi.org/documentation/installation/installing-images/windows.md).
 
-    **If you run Linux or OSX**, there's a [writeimage.sh](https://raw.githubusercontent.com/ccrisan/motionPie/master/board/common/writeimage.sh) script that will do everything for you, including the optional setup of a wireless network connection and setting a static IP address. Just run the script as follows (replacing the arguments with appropriate values):
+    **If you run Linux or OSX**, there's a [writeimage.sh](https://raw.githubusercontent.com/ccrisan/motionPie/master/writeimage.sh) script that will do everything for you, including the optional setup of a wireless network connection and setting a static IP address. Just run the script as follows (replacing the arguments with appropriate values):
 
         ./writeimage.sh -d /dev/mmcblk0 -i "/path/to/motionPie.img"
 
