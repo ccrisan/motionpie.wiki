@@ -12,7 +12,7 @@ Note: Internet Explorer doesn't support MJPEG streams at all; Chrome plays them 
 
 #### How can I enable authentication for the MJPEG stream?
 
-Simply setting a password for the surveillance user will determine the MJPEG stream to use the surveillance credentials.
+In the *Video Streaming* section of the settings panel, you'll find a combo allowing you to choose an authentication mode. Use either *Basic* or *Digest*, depending on your application. The credentials are those configured for the surveillance user.
 
 #### What should I do to have pictures attached to motion notification emails?
 
