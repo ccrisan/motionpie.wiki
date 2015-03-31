@@ -1,4 +1,4 @@
-### Raspberry PI (all variants)
+### Raspberry PI (A, B, A+, B+ variants)
 
 * [board home page](http://www.raspberrypi.org)
 * latest version: [20150331](https://github.com/ccrisan/motionPie/releases/download/20150331/motionpie-raspberrypi-20150331.img.gz)
