@@ -16,7 +16,7 @@
 * latest version: [20150331](https://github.com/ccrisan/motionPie/releases/download/20150331/motionpie-bananapi-20150331.img.gz)
 * kernel: 3.4
 
-### Odroid C1 *(coming soon)*
+### Odroid C1 *(coming soon, help needed)*
 
 * [board home page](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G141578608433)
 
