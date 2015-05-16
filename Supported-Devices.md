@@ -20,7 +20,7 @@
 
 * [board home page](http://www.cubietruck.com/)
 * latest version: [20150516](https://github.com/ccrisan/motionPie/releases/download/20150516/motionpie-cubietruck-20150516.img.gz)
-* kernel: 4.0.3
+* kernel: 4.0
 
 ### Odroid C1 *(coming soon, help needed)*
 
