@@ -16,10 +16,12 @@
 * latest version: [20150331](https://github.com/ccrisan/motionPie/releases/download/20150331/motionpie-bananapi-20150331.img.gz)
 * kernel: 3.4
 
+### Cubietruck
+
+* [board home page](http://www.cubietruck.com/)
+* latest version: [20150516](https://github.com/ccrisan/motionPie/releases/download/20150516/motionpie-cubietruck-20150516.img.gz)
+* kernel: 4.0.3
+
 ### Odroid C1 *(coming soon, help needed)*
 
 * [board home page](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G141578608433)
-
-### Cubietruck *(coming soon)*
-
-* [board home page](http://www.cubietruck.com/)
