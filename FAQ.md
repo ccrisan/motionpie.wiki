@@ -81,10 +81,4 @@ Your motionPie's hostname is displayed on the top bar, in the UI, when logged in
 
 #### I want to report a bug or a feature request. How should I proceed about it?
 
-First of all, search through the [list of issues](https://github.com/ccrisan/motionPie/issues); someone else might have already reported your issue. If you found it, feel free to contribute to the issue with comments.
-
-If your issue hasn't been reported yet, [report it yourself](https://github.com/ccrisan/motionPie/issues/new). Don't be afraid to attach some screenshots; they can be extremely helpful when explaining visual/UI-related problems.
-
-If you know your way around Linux, there are a bunch of log files residing in `/data/log` directory, on a running motionPie instance. If it's easier for you, you can insert the SD card into your laptop and you'll find the `log` directory in the root of the third (and biggest) partition. Mind you that it's an ext4 partition so your Windows machine won't see it.
-
-Attaching the (archived) log directory to the reported issue may help identifying the cause of your problem. Never attach configuration files (the ones found in `/data/etc`) before removing sensitive data from them (e.g. passwords, public IP addresses, etc).
+See [[Reporting An Issue|Reporting-An-Issue]].
