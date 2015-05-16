@@ -6,6 +6,7 @@
 * [[Installation|Installation]]
 * [[Configuration|Configuration]]
 * [[FAQ|FAQ]]
+* [[Reporting An Issue|Reporting-An-Issue]]
 * [[Troubleshooting|Troubleshooting]]
     * [[Raspberry PI Model A|Troubleshooting-Raspberry-PI-Model-A]]
 * [[Tweaks|Tweaks]]
