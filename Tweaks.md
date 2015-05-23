@@ -41,7 +41,7 @@ You can make changes to these files as you please, but keep in mind that various
 
 If you want motionPie run some custom commands at boot, you can create the file `/data/etc/userinit.sh` and fill it up with your commands.
 
-Make sure it does not block (terminate any blocking command with a `&` to run it in the background). Any output can be safely redirected to `/var/log/your_file`; the file will be persisted on the data partition, in the `log` directory. `echo`-ing will print to the console.
+Make sure it does not block (terminate any blocking command with a `&` to run it in the background). Any output can be safely redirected to `/var/log/your_file`; the file will be persisted on the data partition, in the `log` directory. `echo`-ing will print to the console (and thus the line will appear in `/var/log/boot.log`).
 
 There's no need to add a shebang (i.e. `#!/bin/sh`) at the beginning of the file and there is no need to make it executable. It will be run with the `/bin/bash` interpreter anyway.
 
