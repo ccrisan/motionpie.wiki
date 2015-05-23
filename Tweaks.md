@@ -44,3 +44,7 @@ If you want motionPie run some custom commands at boot, you can create the file 
 Make sure it does not block (terminate any blocking command with a `&` to run it in the background). Any output can be safely redirected to `/var/log/your_file`; the file will be persisted on the data partition, in the `log` directory. `echo`-ing will print to the console.
 
 There's no need to add a shebang (i.e. `#!/bin/sh`) at the beginning of the file and there is no need to make it executable. It will be run with the `/bin/bash` interpreter anyway.
+
+### Loading Custom Modules At Startup
+
+If you wish for a certain module to be loaded at startup (because for some reason it doesn't get loaded automatically, or because you need to supply extra arguments when loading it), you can simply create the file `/data/etc/modules` and add the module name, along with any optional arguments to it.
