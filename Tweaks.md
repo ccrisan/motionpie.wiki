@@ -45,6 +45,18 @@ Make sure it does not block (terminate any blocking command with a `&` to run it
 
 There's no need to add a shebang (i.e. `#!/bin/sh`) at the beginning of the file and there is no need to make it executable. It will be run with the `/bin/bash` interpreter anyway.
 
+### Running Commands At Regular Intervals (Cron Support)
+
+If you need to run a certain command at regular intervals, you can use the builtin *cron* support. To configure *cron*, log in using SSH and run the following command:
+
+    EDITOR=nano crontab -e
+
+The *crontab* file is initially empty. After adding your crontab lines, hit `Ctrl-O`, `Enter`, `Ctrl-X` to save and exit the editor. If you're not familiar with the crontab file format, see [cron configuration file](http://en.wikipedia.org/wiki/Cron#Configuration_file) on Wikipedia.
+
+For example, the following line updates the IP address on [freedns.afraid.org](http://freedns.afraid.org) dynamic DNS service, every 5 minutes:
+
+    3,8,13,18,23,28,33,38,43,48,53,58 * * * * sleep 20 ; wget -O - http://freedns.afraid.org/dynamic/update.php?Rry68SBhp93GbgzL7T57FEb6kK9djtvjXGTDEADBEEF= >> /var/log/dyndns.log 2>&1 &
+
 ### Loading Custom Modules At Startup
 
 If you wish for a certain module to be loaded at startup (because for some reason it doesn't get loaded automatically, or because you need to supply extra arguments when loading it), you can simply create the file `/data/etc/modules` and add the module name, along with any optional arguments to it.
