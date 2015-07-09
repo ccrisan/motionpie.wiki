@@ -35,3 +35,9 @@ Why not [mjpg-streamer](http://sourceforge.net/projects/mjpg-streamer/)? Well, b
 Why not [raspistill](https://www.raspberrypi.org/documentation/usage/camera/raspicam/raspistill.md)? Because it uses the *stills* mode (as opposed to the *video* mode), which is significantly slower when it comes to the achievable frame rate.
 
 Why not [raspivid](https://www.raspberrypi.org/documentation/usage/camera/raspicam/raspivid.md)? Because it doesn't output MJPEG (or JPEG) data.
+
+### Tips & Tricks
+
+* Decreasing the image quality (which defaults to 50) will increase the maximum reachable framerate. Try it yourself with values as low as 20 and you'll see the difference, while the quality itself isn't affected that much.
+
+* If by mistake you left the *Enable Debugging* option on while using your motionPie as a Fast Network Camera, turn it off as it will quickly  fill up your SD card with huge log files.
