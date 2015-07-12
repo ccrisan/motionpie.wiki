@@ -37,4 +37,4 @@ When motionPie is used as a network camera for ZoneMinder or any other applicati
 
 When you use the motionEye web UI to check out your cameras, there's a builtin mechanism that detects stalled streams and restarts *motion*. Now, when you use ZoneMinder you probably don't even open the motionEye web UI and therefore the mechanism never kicks in.
 
-motionPie has a simple workaround for this precise issue: there's a *Motion Keep-alive* option under the *Expert Settings* section in the settings panel. Simply enable this option and the motion hanging detection mechanism will be permanently on.
+motionPie has a simple workaround for this precise issue: there's a *Motion Keep-alive* option under the *Expert Settings* section in the settings panel. Simply enable this option and the motion hanging detection mechanism will be permanently on. This option is not enabled by default due to a small performance penalty.
