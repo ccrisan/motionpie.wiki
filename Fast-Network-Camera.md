@@ -40,4 +40,6 @@ Why not [raspivid](https://www.raspberrypi.org/documentation/usage/camera/raspic
 
 * Decreasing the image quality (which defaults to 50) will increase the maximum reachable framerate. Try it yourself with values as low as 20 and you'll see the difference, while the quality itself isn't affected that much.
 
+* Overclocking also improves the performance considerably. For example, on a normally clocked Raspberry PI the maximum throughput is somewhere around 4MB/s; if overclocked using the *turbo* preset, the throughput can go as high as 7 MB/s.
+
 * If by mistake you left the *Enable Debugging* option on while using your motionPie as a Fast Network Camera, turn it off as it will quickly  fill up your SD card with huge log files.
