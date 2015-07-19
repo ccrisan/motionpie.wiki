@@ -1,10 +1,10 @@
 ### Banana PI ###
 
-The watchdog doesn't actually reboot the system when crashes.
+The watchdog doesn't actually reboot the system when hanging.
 
 ### Cubietruck ###
 
-The watchdog doesn't actually reboot the system when crashes.
+The watchdog doesn't actually reboot the system when hanging.
 
 ### Odroid C1 ###
 
