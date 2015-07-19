@@ -10,6 +10,8 @@ All releases are available from [here](https://github.com/ccrisan/motionPie/rele
 
     **If you use Linux or OSX**, there's a [writeimage.sh](https://raw.githubusercontent.com/ccrisan/motionPie/master/writeimage.sh) script that will do everything for you, including the optional setup of a wireless network connection and setting a static IP address. Just run the script as follows (replacing the arguments with appropriate values):
 
+    **Mac OS X Note** -- Added note by redfox05. Instead of /dev/mmcblk0, check to find out the exact device name. You can do this by going to: 'About this Mac' / 'More Info' / 'System Report' / 'Card Reader' to find the SD location. Mine was '/dev/disk4'
+
         ./writeimage.sh -d /dev/mmcblk0 -i "/path/to/motionPie.img"
 
     You can preconfigure a wireless network connection:
