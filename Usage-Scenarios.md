@@ -12,7 +12,7 @@ A **network camera** (also known as an IP camera) is a camera that can stream ov
 
 This is the simplest scenario that will help you get started and will, in many cases, be sufficient:
 
-[photo]
+<p align="center">[[images/scenario-a-single-device-with-a-single-camera.png]]</p>
 
 Advantages:
  * simple setup
@@ -25,7 +25,7 @@ Disadvantages:
 
 This scenario is suitable for places where two or more cameras can be mounted in a common spot, preferably facing different angles:
 
-[photo]
+<p align="center">[[images/scenario-a-single-device-with-multiple-cameras.png]]</p>
 
 Advantages:
  * the cameras can be controlled by a single motionPie device
@@ -39,7 +39,7 @@ Disadvantages:
 
 motionPie is built around *motionEye* which allows controlling of a remote *motionEye* camera from a local *motionEye* installation. Particularly, you can simply designate one of your *motionPie* devices as a *hub* and add all of your other *motionPie*-based cameras to this hub as *remote motionEye cameras*.
 
-[photo]
+<p align="center">[[images/scenario-multiple-devices-with-a-hub.png]]</p>
 
 Advantages:
  * you can manage all of your cameras from one single place (i.e. one browser tab)
@@ -59,7 +59,7 @@ When using Raspberry PIs, the *Fast Network Camera* function should be enabled, 
 
 The server can be *motionPie*-based (preferably using a multicore board) or it can be any Linux system that runs *motionEye*:
 
-[photo]
+<p align="center">[[images/scenario-multiple-devices-with-a-central-server.png]]</p>
 
 Advantages:
  * you can view and manage all of your cameras from one single place (i.e. one browser tab)
