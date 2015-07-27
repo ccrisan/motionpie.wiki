@@ -5,6 +5,7 @@
 * [[Hardware Requirements|Hardware-Requirements]]
 * [[Installation|Installation]]
 * [[Configuration|Configuration]]
+* [[Usage Scenarios|Usage-Scenarios]]
 * [[Fast Network Camera|Fast-Network-Camera]]
 * [[FAQ|FAQ]]
 * [[Reporting An Issue|Reporting-An-Issue]]
