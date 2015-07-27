@@ -52,9 +52,9 @@ Either the new version is marked as *pre-release* (i.e. it still needs some test
 
 ## Shell Access
 
-#### Why do I get *permission denied* when trying to log in with SSH/TTY console?
+#### How can I log in on SSH/TTY console?
 
-Make sure you use `root` or `admin` as username. `admin` is just an alias for `root`. Use the password you set for the administrator in the UI. By default (or when the administrator's password is empty), you need to enter the board's [serial number](#whats-my-boards-serial-number) as password.
+motionPie listens on the standard port 22, if you want to use SSH. Use `root` or `admin` as username (`admin` is just an alias for `root`) and the password that you set for the administrator in the web UI. By default (when the administrator's password is empty), you need to enter the board's [serial number](#whats-my-boards-serial-number) as password.
 
 Also keep in mind that passwords are applied at boot so your new password will be fully effective only after a reboot.
 
