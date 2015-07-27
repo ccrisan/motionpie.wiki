@@ -1,5 +1,9 @@
 ## Options & Configuration 
 
+#### What are the default web UI credentials?
+
+Use `admin` with no password.
+
 #### What's the deal with *Snapshot URL*, *Streaming URL* and *Embed URL*?
 
 **Snapshot URL** serves *a single* JPEG file when requested. The served JPEG image is always the most recently captured frame. You can use this URL as the `src` attribute of an `<img>` HTML tag but keep in mind that *it won't update automatically*. You shouldn't use this unless you know what you are doing.
