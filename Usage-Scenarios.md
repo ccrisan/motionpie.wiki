@@ -2,6 +2,8 @@
 
 **[motionEye](https://bitbucket.org/ccrisan/motioneye/)** is the web user interface (the *frontend*) that you access with your browser to manage your camera(s). **motionPie** is the operating system that uses *motionEye* as frontend and that makes it easy for you to make a surveillance device from a single-board computer. Wherever you can use a *motionPie* device, you could just as well use any *motionEye* system, if you want to customize your setup.
 
+See [this guide](https://bitbucket.org/ccrisan/motioneye/wiki/Installation%20Guide) if you want to install motionEye on a Linux machine.
+
 A **device** is, in this context, a single-board computer that runs *motionPie*. A device can have zero, one or multiple cameras attached. If a device has no camera installed, we call it a **hub**.
 
 A **network camera** (also known as an IP camera) is a camera that can stream over the IP protocol, in a local network. Network cameras can be either standalone camera units designed to stream over IP, or they can be *motionPie*-based devices configured for streaming.
