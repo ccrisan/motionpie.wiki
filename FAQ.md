@@ -88,9 +88,9 @@ Both the *boot* and the *root* partitions are mounted read-only to prevent files
 
 motionPie will never display anything beautiful on your monitor - it is meant to only be used from a web browser. The ugly text that appears on the monitor is actually useful when debugging. Most users should ignore it.
 
-#### How can I turn of the Raspberry PI's camera LED?
+#### How can I turn off the Raspberry PI's camera LED?
 
-Just open the settings panel and, under the *Expert Settings* section, turn of the *Enable CSI Camera Led* option.
+Just open the settings panel and, under the *Expert Settings* section, turn off the *Enable CSI Camera Led* option.
 
 #### What's my board's serial number?
 
