@@ -1,8 +1,8 @@
-Topics:
+### Topics:
 
-* [Options & Configuration](#options-and-configuration)
+* [Options & Configuration](#options--configuration)
 * [Software Updates](#software-updates)
-* [Shell Access](#shell-access)
+* [Command Line & Shell Access](#command-line--shell-access)
 * [Various](#various)
 
 ***
@@ -63,7 +63,7 @@ Starting with [20150315](https://github.com/ccrisan/motionPie/releases/tag/20150
 
 Either the new version is marked as *pre-release* (i.e. it still needs some testing before going stable) or the new version is simply not available for your board.
 
-## Shell Access
+## Command Line & Shell Access
 
 #### How can I log in on SSH/TTY console?
 
@@ -87,6 +87,10 @@ Both the *boot* and the *root* partitions are mounted read-only to prevent files
 #### I am only getting white-on-black text on my monitor. Where is my UI?
 
 motionPie will never display anything beautiful on your monitor - it is meant to only be used from a web browser. The ugly text that appears on the monitor is actually useful when debugging. Most users should ignore it.
+
+#### How can I turn of the Raspberry PI's camera LED?
+
+Just open the settings panel and, under the *Expert Settings* section, turn of the *Enable CSI Camera Led* option.
 
 #### What's my board's serial number?
 
