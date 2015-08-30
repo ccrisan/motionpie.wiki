@@ -1,1 +1,1 @@
-[home](https://github.com/ccrisan/motionPie/wiki) | [[supported devices|Supported-Devices]] | [[installation|Installation]]
+[home](https://github.com/ccrisan/motionpie/wiki) | [[supported devices|Supported-Devices]] | [[installation|Installation]]
