@@ -73,7 +73,7 @@ Also keep in mind that passwords are applied at boot so your new password will b
 
 #### I can't seem to find `apt-get` or any other package manager. What gives?
 
-motionPie is not a general-purpose Linux distribution. You *can't* install packages like you do with a normal distro. If you need to further customize your setup, installing [motionEye](https://bitbucket.org/ccrisan/motioneye/) on a common distro is recommended.
+motionPie is not a general-purpose Linux distribution. You *can't* install packages like you do with a normal distro. If you need to further customize your setup, installing [motionEye](https://github.com/ccrisan/motioneye/) on a common distro is recommended.
 
 #### Why do I get *Read-only file system* when trying to edit a file?
 
