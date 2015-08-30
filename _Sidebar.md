@@ -1,4 +1,4 @@
-* [Home](https://github.com/ccrisan/motionPie/wiki)
+* [Home](https://github.com/ccrisan/motionpie/wiki)
 * [[Features|Features]]
 * [[Screenshots|Screenshots]]
 * [[Supported Devices|Supported-Devices]]
